@@ -1,6 +1,6 @@
 # Yogesh Ram
 
-Chemistry graduate in Mumbai. Eight years in live sports production, now working in data analytics.
+Chemistry graduate in Mumbai. Seven years in live sports production, now working in data analytics.
 
 I started as an intern at SportVot and became its Production Manager, then went freelance: vMix switching, multi-camera production, replay, graphics and scoreboards across 100+ live events. Now I clean data in SQL, build reports in Power BI and Excel, and analyse in Python.
 
