@@ -11,6 +11,7 @@ I started as an intern at SportVot and became its Production Manager, then went 
 - **SQL / MySQL** - joins, CTEs, window functions, aggregations, CASE, subqueries
 - **Excel** - Power Query, pivot tables, XLOOKUP, conditional formatting, dashboards
 - **Power BI** - data modelling, DAX measures, interactive reports
+- **Tableau** - worksheets with bar, stacked bar, line, pie and symbol map views, and a region-to-state hierarchy
 - **Python** - Pandas, Matplotlib, Seaborn, Jupyter
 
 ## Projects
